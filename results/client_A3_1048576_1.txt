@@ -1,0 +1,16 @@
+=== Part A3: Zero-Copy Client ===
+Server: 192.168.1.2:8080
+Duration: 10 seconds
+Number of threads: 1
+Thread 0: Connecting to server...
+Thread 0: Connected!
+
+All threads started. Receiving data for 10 seconds...
+Duration complete. Stopping threads...
+
+=== Statistics ===
+Duration: 10.00 seconds
+Total bytes received: 130898981856
+Total messages received: 2121982
+Throughput: 104.719185 Gbps
+Average latency: 4.71 µs

@@ -1,0 +1,6 @@
+# started on Thu Feb  5 16:25:21 2026
+
+339997611152,,cpu_core/cycles/,62365257469,77.00,,
+2304017935,,cpu_core/L1-dcache-load-misses/,62365257469,77.00,,
+24518,,cpu_core/LLC-load-misses/,62365257469,77.00,,
+5476,,context-switches,79965823035,100.00,,
