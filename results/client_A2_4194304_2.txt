@@ -1,0 +1,18 @@
+=== Part A2: One-Copy Client (recvmsg) ===
+Server: 192.168.1.2:8080
+Duration: 10 seconds
+Number of threads: 2
+Thread 0: Connecting to server...
+Thread 0: Connected!
+Thread 1: Connecting to server...
+Thread 1: Connected!
+
+All threads started. Receiving data for 10 seconds...
+Duration complete. Stopping threads...
+
+=== Statistics ===
+Duration: 10.00 seconds
+Total bytes received: 232974043224
+Total messages received: 3610343
+Throughput: 186.379235 Gbps
+Average latency: 2.77 µs

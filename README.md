@@ -124,8 +124,8 @@ Parameters:
 
 ### Automated Experiments
 ```bash
-chmod +x MT25XXX_PartC_experiment.sh
-./MT25XXX_PartC_experiment.sh
+chmod +x MT25016_PartC_experiment.sh
+sudo ./MT25016_PartC_experiment.sh
 ```
 
 This will:

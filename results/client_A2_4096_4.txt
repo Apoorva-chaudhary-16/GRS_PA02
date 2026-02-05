@@ -16,7 +16,7 @@ Duration complete. Stopping threads...
 
 === Statistics ===
 Duration: 10.00 seconds
-Total bytes received: 47666581968
-Total messages received: 17680959
-Throughput: 38.133266 Gbps
-Average latency: 0.57 µs
+Total bytes received: 47740792256
+Total messages received: 17734896
+Throughput: 38.192634 Gbps
+Average latency: 0.56 µs

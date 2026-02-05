@@ -1,0 +1,16 @@
+=== Part A1: Two-Copy Client (send/recv) ===
+Server: 192.168.1.2:8080
+Duration: 10 seconds
+Number of threads: 1
+Thread 0: Connecting to server...
+Thread 0: Connected!
+
+All threads started. Receiving data for 10 seconds...
+Duration complete. Stopping threads...
+
+=== Statistics ===
+Duration: 10.00 seconds
+Total bytes received: 120659786208
+Total messages received: 1855505
+Throughput: 96.527829 Gbps
+Average latency: 5.39 µs

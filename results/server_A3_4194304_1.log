@@ -1,0 +1,2 @@
+Warning: SO_ZEROCOPY not supported, falling back to regular send: Protocol not available
+./MT25016_PartA3_Server: Broken pipe

@@ -1,6 +1,6 @@
-# started on Thu Feb  5 16:16:35 2026
+# started on Thu Feb  5 17:33:57 2026
 
-46178293565,,cpu_core/cycles/,9973403213,99.00,,
-260849836,,cpu_core/L1-dcache-load-misses/,9973403213,99.00,,
-28501,,cpu_core/LLC-load-misses/,9973403213,99.00,,
-46,,context-switches,9999231856,100.00,,
+46419980387,,cpu_core/cycles/,9988120946,99.00,,
+281433005,,cpu_core/L1-dcache-load-misses/,9988120946,99.00,,
+28551,,cpu_core/LLC-load-misses/,9988120946,99.00,,
+495,,context-switches,9996023866,100.00,,
